@@ -1,18 +1,22 @@
 {
-  "name": "maison-aurelia",
+  "name": "aurelia",
   "private": true,
   "version": "1.0.0",
-  "description": "A luxury boutique front-end built with React and Vite.",
+  "description": "Aurelia coffee shop built with React and Vite.",
   "type": "module",
   "scripts": {
+    "photos": "node scripts/photos.mjs",
+    "predev": "node scripts/deps.mjs && npm run photos",
     "dev": "vite",
+    "prebuild": "node scripts/deps.mjs && npm run photos",
     "build": "vite build",
     "preview": "vite preview"
   },
   "dependencies": {
     "lucide-react": "^0.460.0",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
