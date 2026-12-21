@@ -98,17 +98,15 @@
 
 ## Creative Covers
 
+<p align="center">
+  <img src="docs/aurelia-cover-6.png" alt="Aurelia wave coffee strip" width="100%">
+</p>
+
 <table>
   <tr>
-    <td width="33.3%" align="center">
-      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 210'%3E%3Crect width='400' height='210' rx='16' fill='%232B1A14'/%3E%3Ccircle cx='200' cy='112' r='62' fill='%235C2D16'/%3E%3Ccircle cx='200' cy='112' r='44' fill='%23F5E9DC'/%3E%3Cpath d='M200 144C200 144 170 123 170 102C170 92 178 85 187 85C193 85 198 89 200 94C202 89 207 85 213 85C222 85 230 92 230 102C230 123 200 144 200 144Z' fill='%23B85021'/%3E%3Ctext x='200' y='194' text-anchor='middle' fill='%23F5E9DC' font-family='sans-serif' font-size='15' font-weight='700'%3EVELVET CREMA%3C/text%3E%3C/svg%3E" alt="Velvet Crema" width="100%">
-    </td>
-    <td width="33.3%" align="center">
-      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 210'%3E%3Crect width='400' height='210' rx='16' fill='%23F5E9DC'/%3E%3Cpath d='M135 55H265L228 112L272 162H128L172 112Z' fill='%23B85021'/%3E%3Crect x='125' y='44' width='150' height='14' rx='7' fill='%233B1E12'/%3E%3Ccircle cx='200' cy='135' r='10' fill='%23F5E9DC'/%3E%3Ctext x='200' y='194' text-anchor='middle' fill='%233B1E12' font-family='sans-serif' font-size='15' font-weight='700'%3ESLOW DRIP LAB%3C/text%3E%3C/svg%3E" alt="Slow Drip Lab" width="100%">
-    </td>
-    <td width="33.3%" align="center">
-      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 210'%3E%3Crect width='400' height='210' rx='16' fill='%237A4322'/%3E%3Cellipse cx='155' cy='112' rx='36' ry='52' transform='rotate(-22 155 112)' fill='%232B1A14'/%3E%3Cellipse cx='245' cy='112' rx='36' ry='52' transform='rotate(22 245 112)' fill='%23F5E9DC'/%3E%3Cpath d='M145 78C164 102 152 126 168 148' stroke='%23F5E9DC' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Cpath d='M235 78C254 102 242 126 258 148' stroke='%237A4322' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Ctext x='200' y='194' text-anchor='middle' fill='%23F5E9DC' font-family='sans-serif' font-size='15' font-weight='700'%3EROAST ARCHIVE%3C/text%3E%3C/svg%3E" alt="Roast Archive" width="100%">
-    </td>
+    <td width="33.3%" align="center"><img src="docs/aurelia-cover-1.png" alt="Steam mug" width="100%"></td>
+    <td width="33.3%" align="center"><img src="docs/aurelia-cover-2.png" alt="Latte hearts" width="100%"></td>
+    <td width="33.3%" align="center"><img src="docs/aurelia-cover-4.png" alt="Signature cup" width="100%"></td>
   </tr>
 </table>
 
@@ -119,19 +117,32 @@
 <table>
   <tr>
     <td align="center" width="25%">
-      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' rx='22' fill='%233B1E12'/%3E%3Cellipse cx='48' cy='48' rx='20' ry='28' transform='rotate(-20 48 48)' fill='%23D98A3C'/%3E%3Cpath d='M38 24C50 40 44 56 58 72' stroke='%233B1E12' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" width="64" alt="Beans"><br>
+      <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Coffee bean">
+        <ellipse cx="28" cy="28" rx="15" ry="20" transform="rotate(-24 28 28)" fill="#3B1E12"/>
+        <path d="M21 11C28 22 25 34 35 45" stroke="#F5E9DC" stroke-width="3" stroke-linecap="round"/>
+      </svg><br>
       <sub><b>Beans</b></sub>
     </td>
     <td align="center" width="25%">
-      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' rx='22' fill='%235C2D16'/%3E%3Cpath d='M24 54H58L66 36H78L70 68H32L24 54Z' fill='%23F5E9DC'/%3E%3Cpath d='M46 20C46 27 40 30 40 36' stroke='%23E8B878' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E" width="64" alt="Kettle"><br>
+      <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Kettle pour">
+        <path d="M14 28H34L38 20H45L41 37H18L14 28Z" fill="#B85021"/>
+        <path d="M28 11C28 15 25 17 25 20" stroke="#7A4322" stroke-width="3" stroke-linecap="round"/>
+      </svg><br>
       <sub><b>Kettle</b></sub>
     </td>
     <td align="center" width="25%">
-      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' rx='22' fill='%23B85021'/%3E%3Crect x='24' y='32' width='48' height='36' rx='12' fill='%23F5E9DC'/%3E%3Ccircle cx='48' cy='50' r='11' fill='%235C2D16'/%3E%3Crect x='34' y='72' width='28' height='6' rx='3' fill='%23F5E9DC'/%3E%3C/svg%3E" width="64" alt="Grinder"><br>
-      <sub><b>Grinder</b></sub>
+      <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Latte heart">
+        <circle cx="28" cy="28" r="20" fill="#F5E9DC"/>
+        <circle cx="28" cy="28" r="14" fill="#7A4322"/>
+        <path d="M28 36C28 36 19 30.5 19 24.5C19 21.8 21.2 20 23.6 20C25.5 20 27.1 21.1 28 22.7C28.9 21.1 30.5 20 32.4 20C34.8 20 37 21.8 37 24.5C37 30.5 28 36 28 36Z" fill="#F5E9DC"/>
+      </svg><br>
+      <sub><b>Latte Art</b></sub>
     </td>
     <td align="center" width="25%">
-      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 96 96'%3E%3Crect width='96' height='96' rx='22' fill='%232B1A14'/%3E%3Cpath d='M20 58C20 44 32 34 48 34C64 34 76 44 76 58C76 66 67 72 58 72H38C29 72 20 66 20 58Z' fill='%23E8B878'/%3E%3Cpath d='M36 38V68M48 34V72M60 38V68' stroke='%235C2D16' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" width="64" alt="Pastry"><br>
+      <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Croissant pairing">
+        <path d="M12 31C12 24 19 19 28 19C37 19 44 24 44 31C44 35 39 38 34 38H22C17 38 12 35 12 31Z" fill="#D98A3C"/>
+        <path d="M21 21V37M28 19V38M35 21V37" stroke="#5C2D16" stroke-width="2.5" stroke-linecap="round"/>
+      </svg><br>
       <sub><b>Pastry</b></sub>
     </td>
   </tr>
@@ -141,16 +152,10 @@
 
 ## Mood Board
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 180'%3E%3Crect width='520' height='180' rx='14' fill='%231E120D'/%3E%3Ccircle cx='95' cy='90' r='50' fill='%23B85021'/%3E%3Ccircle cx='95' cy='90' r='30' fill='%23F5E9DC'/%3E%3Ctext x='175' y='82' fill='%23F5E9DC' font-family='sans-serif' font-size='26' font-weight='700'%3EMorning Sun%3C/text%3E%3Ctext x='175' y='116' fill='%23E8B878' font-family='sans-serif' font-size='16'%3EGolden crema &amp; toasted cardamom%3C/text%3E%3C/svg%3E" alt="Morning Sun" width="100%">
-    </td>
-    <td width="50%" align="center">
-      <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 520 180'%3E%3Crect width='520' height='180' rx='14' fill='%23EADBC8'/%3E%3Crect x='45' y='40' width='100' height='100' rx='24' fill='%233B1E12'/%3E%3Cpath d='M75 110L115 70' stroke='%23F5E9DC' stroke-width='8' stroke-linecap='round'/%3E%3Ctext x='175' y='82' fill='%232B1A14' font-family='sans-serif' font-size='26' font-weight='700'%3ENight Pour%3C/text%3E%3Ctext x='175' y='116' fill='%237A4322' font-family='sans-serif' font-size='16'%3EDark cacao, vinyl &amp; slow sips%3C/text%3E%3C/svg%3E" alt="Night Pour" width="100%">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/aurelia-cover-4.png" alt="Aurelia dark mood card" width="48%">
+  <img src="docs/aurelia-cover-2.png" alt="Aurelia cream mood card" width="48%">
+</p>
 
 ---
 
@@ -158,50 +163,9 @@
 
 <table>
   <tr>
-    <td align="center" width="25%"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 56'%3E%3Crect width='180' height='56' rx='10' fill='%232B1A14'/%3E%3C/svg%3E" alt="Espresso" width="100%"><br><sub><b>#2B1A14</b></sub></td>
-    <td align="center" width="25%"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 56'%3E%3Crect width='180' height='56' rx='10' fill='%23B85021'/%3E%3C/svg%3E" alt="Terracotta" width="100%"><br><sub><b>#B85021</b></sub></td>
-    <td align="center" width="25%"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 56'%3E%3Crect width='180' height='56' rx='10' fill='%237A4322'/%3E%3C/svg%3E" alt="Roast" width="100%"><br><sub><b>#7A4322</b></sub></td>
-    <td align="center" width="25%"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 56'%3E%3Crect width='180' height='56' rx='10' fill='%23F5E9DC'/%3E%3C/svg%3E" alt="Cream" width="100%"><br><sub><b>#F5E9DC</b></sub></td>
+    <td align="center" width="25%"><img src="https://dummyimage.com/140x42/2B1A14/2B1A14.png" alt="Espresso"><br><sub><b>#2B1A14</b></sub></td>
+    <td align="center" width="25%"><img src="https://dummyimage.com/140x42/B85021/B85021.png" alt="Terracotta"><br><sub><b>#B85021</b></sub></td>
+    <td align="center" width="25%"><img src="https://dummyimage.com/140x42/7A4322/7A4322.png" alt="Roast"><br><sub><b>#7A4322</b></sub></td>
+    <td align="center" width="25%"><img src="https://dummyimage.com/140x42/F5E9DC/F5E9DC.png" alt="Cream"><br><sub><b>#F5E9DC</b></sub></td>
   </tr>
 </table>
-
----
-
-## Photo Gallery
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="docs/images.jfif" alt="Ceramic latte cup on wooden table" width="100%"><br>
-      <sub><b>Morning Latte</b> — Warm ceramic cup &amp; spoon</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="docs/Untitled-5%20copy_6_0.jpg.avif" alt="Roasted coffee beans in burlap sack" width="100%"><br>
-      <sub><b>Roasted Beans</b> — Fresh harvest sack pour</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33.3%" align="center">
-      <img src="docs/images%20(1).jfif" alt="Assorted coffee cups overhead" width="100%"><br>
-      <sub><b>Tasting Flight</b> — Overhead cup lineup</sub>
-    </td>
-    <td width="33.3%" align="center">
-      <img src="docs/images%20(2).jfif" alt="Latte art on wooden origin board" width="100%"><br>
-      <sub><b>Origin Tray</b> — Rosette pour &amp; blend card</sub>
-    </td>
-    <td width="33.3%" align="center">
-      <img src="docs/transcend-flavor-dark-brown.webp" alt="Pour-over carafe, dark chocolate and coffee cup" width="100%"><br>
-      <sub><b>Slow Pairing</b> — Carafe, cacao &amp; caramel</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-## Photo Assets
-
-* `docs/images.jfif` — Morning Latte ceramic cup shot[cite: 7]
-* `docs/Untitled-5 copy_6_0.jpg.avif` — Roasted coffee beans burlap sack[cite: 8]
-* `docs/images (1).jfif` — Overhead coffee tasting cups[cite: 9]
-* `docs/images (2).jfif` — Latte art on wooden origin board[cite: 10]
-* `docs/transcend-flavor-dark-brown.webp` — Pour-over carafe &amp; dark chocolate pairing[cite: 11]
