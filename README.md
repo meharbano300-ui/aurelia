@@ -164,3 +164,44 @@
     <td align="center" width="25%"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 56'%3E%3Crect width='180' height='56' rx='10' fill='%23F5E9DC'/%3E%3C/svg%3E" alt="Cream" width="100%"><br><sub><b>#F5E9DC</b></sub></td>
   </tr>
 </table>
+
+---
+
+## Photo Gallery
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="docs/images.jfif" alt="Ceramic latte cup on wooden table" width="100%"><br>
+      <sub><b>Morning Latte</b> — Warm ceramic cup &amp; spoon</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="docs/Untitled-5%20copy_6_0.jpg.avif" alt="Roasted coffee beans in burlap sack" width="100%"><br>
+      <sub><b>Roasted Beans</b> — Fresh harvest sack pour</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33.3%" align="center">
+      <img src="docs/images%20(1).jfif" alt="Assorted coffee cups overhead" width="100%"><br>
+      <sub><b>Tasting Flight</b> — Overhead cup lineup</sub>
+    </td>
+    <td width="33.3%" align="center">
+      <img src="docs/images%20(2).jfif" alt="Latte art on wooden origin board" width="100%"><br>
+      <sub><b>Origin Tray</b> — Rosette pour &amp; blend card</sub>
+    </td>
+    <td width="33.3%" align="center">
+      <img src="docs/transcend-flavor-dark-brown.webp" alt="Pour-over carafe, dark chocolate and coffee cup" width="100%"><br>
+      <sub><b>Slow Pairing</b> — Carafe, cacao &amp; caramel</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Photo Assets
+
+* `docs/images.jfif` — Morning Latte ceramic cup shot[cite: 7]
+* `docs/Untitled-5 copy_6_0.jpg.avif` — Roasted coffee beans burlap sack[cite: 8]
+* `docs/images (1).jfif` — Overhead coffee tasting cups[cite: 9]
+* `docs/images (2).jfif` — Latte art on wooden origin board[cite: 10]
+* `docs/transcend-flavor-dark-brown.webp` — Pour-over carafe &amp; dark chocolate pairing[cite: 11]
