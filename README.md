@@ -1,103 +1,59 @@
-# Aurelia
+<p align="center"><img src="docs/banner.svg" alt="Aurelia" width="100%"></p>
 
-Coffee shop website built with React and Vite.
+<h3 align="center">Coffee from around the world, poured slowly ☕</h3>
 
-```bash
-npm install
-npm run dev
-```
+<p align="center">A warm, playful coffee shop website built with React, Vite and Three.js.</p>
 
-`npm run dev` first downloads the photos into `public/images` (internet needed once). They then show below. Credit and licence for each photo is on its Wikimedia page; check them before publishing the site.
+<p align="center"><img src="docs/mugs.svg" alt="Steaming coffee mugs" width="100%"></p>
 
-## Gallery
+## The story
 
-### Espresso
+Aurelia is a coffee house experience on the web. Deep roast browns, golden highlights and a chunky, cheerful typeface give it a cozy personality, while motion makes the page feel freshly brewed.
 
-<img src="public/images/espresso.jpg" alt="Espresso" width="360">
+<p align="center"><img src="docs/aurelia-cover-4.png" alt="Aurelia with a latte cup" width="100%"></p>
 
-A short, strong shot pressed through fine grounds, topped with crema.
+## What’s inside
 
-### Flat White
+| | |
+|---|---|
+| ☕ **12 coffees** | Favourites from Italy to Senegal, each with its story, ingredients and strength |
+| 🌍 **Filter by region** | Browse coffees by the part of the world they come from |
+| 🛒 **Cart and ordering** | Pick a size, fill the cart and prepare the order for WhatsApp |
+| 🚚 **Delivery** | Rs 200 delivery, free on orders over Rs 3000 |
+| ✨ **Motion** | Floating beans, a coffee carousel, tilting cards and scroll scenes |
 
-<img src="public/images/flat-white.jpg" alt="Flat White" width="360">
+<p align="center"><img src="docs/aurelia-cover-2.png" alt="Aurelia with latte art" width="100%"></p>
 
-Espresso under a thin layer of silky steamed milk.
+## The menu
 
-### Turkish Coffee
+| Coffee | Home | Price |
+|---|---|---|
+| Espresso | Italy | Rs 450 |
+| Flat White | Australia | Rs 650 |
+| Turkish Coffee | Türkiye | Rs 550 |
+| Café de Olla | Mexico | Rs 600 |
+| Cà Phê Sữa Đá | Vietnam | Rs 700 |
+| Cappuccino | Italy | Rs 650 |
+| Cold Brew | USA | Rs 700 |
+| Café Touba | Senegal | Rs 600 |
+| Caffè Latte | Italy | Rs 680 |
+| Affogato | Italy | Rs 750 |
+| Caffè Mocha | USA | Rs 750 |
+| Macchiato | Italy | Rs 550 |
 
-<img src="public/images/turkish.jpg" alt="Turkish Coffee" width="360">
+## The look
 
-Very fine coffee simmered in a cezve and served unfiltered.
+- **Typeface:** Cherry Bomb One for the Aurelia name
+- **Colours:** dark roast `#2a120a`, caramel `#b4461b`, gold `#f0b35a`, cream `#f6ebdd`
 
-### Café de Olla
+## Built with
 
-<img src="public/images/olla.jpg" alt="Café de Olla" width="360">
+React · Vite · Three.js · Lucide icons · CSS animations
 
-Coffee brewed in a clay pot with cinnamon and raw cane sugar.
+## Photo credits
 
-### Cà Phê Sữa Đá
+Coffee photos come from Wikimedia. Each photo’s author and licence are listed on its Wikimedia page.
 
-<img src="public/images/vietnam.jpg" alt="Cà Phê Sữa Đá" width="360">
+<p align="center"><img src="docs/aurelia-cover-6.png" alt="Aurelia" width="100%"></p>
 
-Slow phin drip over sweet condensed milk, poured on ice.
-
-### Cappuccino
-
-<img src="public/images/cappuccino.jpg" alt="Cappuccino" width="360">
-
-Equal parts espresso, steamed milk and foam.
-
-### Cold Brew
-
-<img src="public/images/cold-brew.jpg" alt="Cold Brew" width="360">
-
-Steeped cold for many hours for a smooth, mellow cup.
-
-### Café Touba
-
-<img src="public/images/touba.jpg" alt="Café Touba" width="360">
-
-Coffee roasted with grains of Selim for a peppery warmth.
-
-### Caffè Latte
-
-<img src="public/images/latte.jpg" alt="Caffè Latte" width="360">
-
-Mostly steamed milk, a shot of espresso and a little foam.
-
-### Affogato
-
-<img src="public/images/affogato.jpg" alt="Affogato" width="360">
-
-Hot espresso poured over vanilla gelato.
-
-### Caffè Mocha
-
-<img src="public/images/mocha.jpg" alt="Caffè Mocha" width="360">
-
-Espresso and chocolate under soft steamed milk.
-
-### Macchiato
-
-<img src="public/images/macchiato.jpg" alt="Macchiato" width="360">
-
-A shot of espresso marked with a spoon of milk foam.
-
-### The beans
-
-<img src="public/images/beans.jpg" alt="The beans" width="360">
-
-Beans are the seeds of the coffee fruit. Roasting turns them from green to brown and builds their aroma.
-
-### The roast
-
-<img src="public/images/roast.jpg" alt="The roast" width="360">
-
-Light roasts keep bright, fruity notes. Dark roasts taste bolder and more bitter.
-
-### The house
-
-<img src="public/images/house.jpg" alt="The house" width="360">
-
-A table, a warm cup and no hurry. We are open every day, 8 am to 11 pm.
-
+<p align="center"><b>A table, a warm cup and no hurry.</b></p>
