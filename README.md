@@ -96,48 +96,76 @@
 
 ---
 
-## Highlights
+## Creative Covers
 
-- **Slow-Pour Storytelling:** Origin notes, roast profiles, and tasting cards designed for a cozy cafe experience.
-- **Interactive 3D Touches:** Three.js-powered visuals paired with fast React + Vite rendering.
-- **Cohesive Brand System:** Matching dark espresso, terracotta, and cream covers for social previews and docs.
+<p align="center">
+  <img src="docs/aurelia-cover-6.png" alt="Aurelia wave coffee strip" width="100%">
+</p>
 
----
-
-## The Aurelia Experience
-
-Aurelia is designed to feel less like a rushed checkout page and more like stepping into a quiet neighborhood roastery:
-
-- **Editorial Landing Flow:** Warm typography, tactile spacing, and soft contrast shifts from deep roast browns to sunlit cream.
-- **Tasting &amp; Origin Cards:** Clear breakdowns of altitude, processing methods, acidity, and finish so visitors can pick a roast by mood.
-- **3D Atmosphere:** Subtle camera motion and depth cues that keep the page lively without overpowering readability.
-- **Social &amp; OG Readiness:** Dedicated cover variations (`aurelia-cover-1.png` through `aurelia-cover-6.png`) for hero sections, link previews, and release notes.
+<table>
+  <tr>
+    <td width="33.3%" align="center"><img src="docs/aurelia-cover-1.png" alt="Steam mug" width="100%"></td>
+    <td width="33.3%" align="center"><img src="docs/aurelia-cover-2.png" alt="Latte hearts" width="100%"></td>
+    <td width="33.3%" align="center"><img src="docs/aurelia-cover-4.png" alt="Signature cup" width="100%"></td>
+  </tr>
+</table>
 
 ---
 
-## Signature Roast Profiles
+## Brew Ritual Icons
 
-| Blend / Style | Vibe | Tasting Notes | Best Served |
-| :--- | :--- | :--- | :--- |
-| **Aurelia House Reserve** | Balanced &amp; velvety | Roasted hazelnut, dark cocoa, caramel | Espresso or Cortado |
-| **Highland Pour-Over** | Bright &amp; floral | Bergamot, honeyed peach, clean tea finish | V60 / Chemex |
-| **Velvet Latte Edition** | Comforting &amp; sweet | Toasted almond, vanilla bean, warm milk | Hot Latte / Flat White |
-| **Midnight Cold Steep** | Bold &amp; smooth | Cacao nib, molasses, low acidity | Over clear ice |
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Coffee bean">
+        <ellipse cx="28" cy="28" rx="15" ry="20" transform="rotate(-24 28 28)" fill="#3B1E12"/>
+        <path d="M21 11C28 22 25 34 35 45" stroke="#F5E9DC" stroke-width="3" stroke-linecap="round"/>
+      </svg><br>
+      <sub><b>Beans</b></sub>
+    </td>
+    <td align="center" width="25%">
+      <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Kettle pour">
+        <path d="M14 28H34L38 20H45L41 37H18L14 28Z" fill="#B85021"/>
+        <path d="M28 11C28 15 25 17 25 20" stroke="#7A4322" stroke-width="3" stroke-linecap="round"/>
+      </svg><br>
+      <sub><b>Kettle</b></sub>
+    </td>
+    <td align="center" width="25%">
+      <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Latte heart">
+        <circle cx="28" cy="28" r="20" fill="#F5E9DC"/>
+        <circle cx="28" cy="28" r="14" fill="#7A4322"/>
+        <path d="M28 36C28 36 19 30.5 19 24.5C19 21.8 21.2 20 23.6 20C25.5 20 27.1 21.1 28 22.7C28.9 21.1 30.5 20 32.4 20C34.8 20 37 21.8 37 24.5C37 30.5 28 36 28 36Z" fill="#F5E9DC"/>
+      </svg><br>
+      <sub><b>Latte Art</b></sub>
+    </td>
+    <td align="center" width="25%">
+      <svg width="52" height="52" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Croissant pairing">
+        <path d="M12 31C12 24 19 19 28 19C37 19 44 24 44 31C44 35 39 38 34 38H22C17 38 12 35 12 31Z" fill="#D98A3C"/>
+        <path d="M21 21V37M28 19V38M35 21V37" stroke="#5C2D16" stroke-width="2.5" stroke-linecap="round"/>
+      </svg><br>
+      <sub><b>Pastry</b></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Design Direction &amp; Color Palette
+## Mood Board
 
-- **Espresso Dark (`#2B1A14` / `#3B1E12`):** Anchors hero sections, navigation contrast, and 3D lighting moods.
-- **Terracotta Roast (`#B85021` / `#5C2D16`):** Highlights accents, interactive states, and signature badges.
-- **Warm Cream (`#F5E9DC` / `#E8D8C8`):** Keeps long-form tasting notes and cards calm and legible.
+<p align="center">
+  <img src="docs/aurelia-cover-4.png" alt="Aurelia dark mood card" width="48%">
+  <img src="docs/aurelia-cover-2.png" alt="Aurelia cream mood card" width="48%">
+</p>
 
 ---
 
-## Repository Assets
+## Atmosphere Palette
 
-- `docs/banner.svg` — Main header artwork
-- `docs/aurelia-cover-1.png` — Dark steam-mug cover
-- `docs/aurelia-cover-2.png` — Cream latte-art cover
-- `docs/aurelia-cover-4.png` — Dark latte-cup showcase
-- `docs/aurelia-cover-6.png` — Wavy coffee-bar banner
+<table>
+  <tr>
+    <td align="center" width="25%"><img src="https://dummyimage.com/140x42/2B1A14/2B1A14.png" alt="Espresso"><br><sub><b>#2B1A14</b></sub></td>
+    <td align="center" width="25%"><img src="https://dummyimage.com/140x42/B85021/B85021.png" alt="Terracotta"><br><sub><b>#B85021</b></sub></td>
+    <td align="center" width="25%"><img src="https://dummyimage.com/140x42/7A4322/7A4322.png" alt="Roast"><br><sub><b>#7A4322</b></sub></td>
+    <td align="center" width="25%"><img src="https://dummyimage.com/140x42/F5E9DC/F5E9DC.png" alt="Cream"><br><sub><b>#F5E9DC</b></sub></td>
+  </tr>
+</table>
