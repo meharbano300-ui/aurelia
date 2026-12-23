@@ -1,8 +1,8 @@
 <p align="center"><img src="docs/banner.svg" alt="Aurelia" width="100%"></p>
 
-<h3 align="center">Coffee from around the world, poured slowly ☕</h3>
+<h3 align="center">Warm Cups, Cozy Vibes, Daily Joy ☕</h3>
 
-<p align="center">A warm, playful coffee shop website built with React, Vite and Three.js.</p>
+<p align="center">Freshly roasted coffee and sweet treats crafted to make every morning brighter.</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-Vite-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React + Vite">
