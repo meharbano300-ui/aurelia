@@ -51,7 +51,7 @@
 
 <table>
   <tr>
-    <td align="center" width="20%">
+    <td align="center" width="12.5%">
       <svg width="44" height="44" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Espresso cup">
         <rect x="8" y="18" width="24" height="18" rx="6" fill="#5C2D16"/>
         <path d="M32 22H36C38.8 22 41 24.2 41 27C41 29.8 38.8 32 36 32H32" stroke="#5C2D16" stroke-width="3.5" stroke-linecap="round"/>
@@ -60,7 +60,7 @@
       </svg><br>
       <sub><b>Espresso</b></sub>
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="12.5%">
       <svg width="44" height="44" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Latte cup">
         <path d="M10 18H32L29.5 35C29.1 37.3 27.1 39 24.8 39H17.2C14.9 39 12.9 37.3 12.5 35L10 18Z" fill="#B85021"/>
         <path d="M32 22H36C38.2 22 40 23.8 40 26V28C40 30.2 38.2 32 36 32H31" stroke="#B85021" stroke-width="3" stroke-linecap="round"/>
@@ -68,14 +68,14 @@
       </svg><br>
       <sub><b>Cappuccino</b></sub>
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="12.5%">
       <svg width="44" height="44" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Pour over carafe">
         <path d="M15 14H33L27 25L34 38C34.6 39.2 33.7 40.5 32.4 40.5H15.6C14.3 40.5 13.4 39.2 14 38L21 25L15 14Z" fill="#7A4322"/>
         <rect x="13" y="10" width="22" height="4" rx="2" fill="#E8D8C8"/>
       </svg><br>
       <sub><b>Pour Over</b></sub>
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="12.5%">
       <svg width="44" height="44" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Iced coffee cup">
         <path d="M13 15H35L32 40C31.8 41.4 30.6 42.5 29.2 42.5H18.8C17.4 42.5 16.2 41.4 16 40L13 15Z" fill="#2B1A14"/>
         <path d="M27 7L24 22" stroke="#B85021" stroke-width="3" stroke-linecap="round"/>
@@ -83,13 +83,40 @@
       </svg><br>
       <sub><b>Cold Brew</b></sub>
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="12.5%">
       <svg width="44" height="44" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Matcha latte cup">
         <rect x="9" y="19" width="24" height="17" rx="7" fill="#5D7346"/>
         <path d="M33 23H36.5C38.7 23 40.5 24.8 40.5 27C40.5 29.2 38.7 31 36.5 31H33" stroke="#5D7346" stroke-width="3.2" stroke-linecap="round"/>
         <rect x="8" y="38" width="26" height="3.5" rx="1.75" fill="#E8D8C8"/>
       </svg><br>
       <sub><b>Matcha</b></sub>
+    </td>
+    <td align="center" width="12.5%">
+      <svg width="44" height="44" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Mocha cup">
+        <rect x="9" y="18" width="24" height="18" rx="6" fill="#4A2C2A"/>
+        <path d="M33 22H36.5C38.7 22 40.5 23.8 40.5 26C40.5 28.2 38.7 30 36.5 30H33" stroke="#4A2C2A" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M13 18C13 14.5 16.5 12.5 21 12.5C25.5 12.5 29 14.5 29 18H13Z" fill="#F5E9DC"/>
+        <rect x="7" y="38" width="28" height="3.5" rx="1.75" fill="#E8D8C8"/>
+      </svg><br>
+      <sub><b>Mocha</b></sub>
+    </td>
+    <td align="center" width="12.5%">
+      <svg width="44" height="44" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Americano cup">
+        <path d="M11 16H31L29 36C28.8 37.8 27.3 39 25.5 39H16.5C14.7 39 13.2 37.8 13 36L11 16Z" fill="#3B2314"/>
+        <path d="M31 20H35C37.2 20 39 21.8 39 24V26C39 28.2 37.2 30 35 30H30" stroke="#3B2314" stroke-width="3" stroke-linecap="round"/>
+        <path d="M17 11C17 9 18.5 8 18.5 6.5M23 11C23 9 24.5 8 24.5 6.5" stroke="#8C5A3C" stroke-width="2.2" stroke-linecap="round"/>
+        <rect x="9" y="40" width="24" height="3" rx="1.5" fill="#E8D8C8"/>
+      </svg><br>
+      <sub><b>Americano</b></sub>
+    </td>
+    <td align="center" width="12.5%">
+      <svg width="44" height="44" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Flat White cup">
+        <rect x="8" y="20" width="26" height="15" rx="7.5" fill="#C68B59"/>
+        <path d="M34 23H37C39.2 23 41 24.8 41 27C41 29.2 39.2 31 37 31H33.5" stroke="#C68B59" stroke-width="3" stroke-linecap="round"/>
+        <ellipse cx="21" cy="20" rx="13" ry="3" fill="#F5E9DC"/>
+        <rect x="7" y="37" width="28" height="3.5" rx="1.75" fill="#E8D8C8"/>
+      </svg><br>
+      <sub><b>Flat White</b></sub>
     </td>
   </tr>
 </table>
